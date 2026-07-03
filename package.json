@@ -1,0 +1,10 @@
+{
+  "name": "aspire-pruthvi-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Aspire by Pruthvi portfolio website for freelance websites, app UI, SEO pages, animation, and project showcases.",
+  "scripts": {
+    "start": "python -m http.server 8080",
+    "dev": "python -m http.server 8080"
+  }
+}

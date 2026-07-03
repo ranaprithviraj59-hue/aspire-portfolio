@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Browse Aspire projects by Pruthvi, including websites, animated landing pages, web app UI, SEO pages, and mobile app UI concepts.">
+    <meta name="theme-color" content="#10151f">
+    <meta property="og:title" content="Aspire Projects by Pruthvi">
+    <meta property="og:description" content="A shareable project library for websites, UI, animation, SEO pages, and digital work.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="assets/aspire-hero.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <title>Projects | Aspire by Pruthvi</title>
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css?v=4">
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="index.html" aria-label="Aspire home">
+        <span class="brand-mark">A</span>
+        <span>
+          <strong>Aspire</strong>
+          <small>by Pruthvi</small>
+        </span>
+      </a>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="index.html#services">Services</a>
+        <a href="index.html#skills">Skills</a>
+        <a href="index.html#pricing">Pricing</a>
+        <a class="active" href="projects.html">Projects</a>
+        <a href="index.html#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="page-hero reveal">
+        <p class="eyebrow">Project library</p>
+        <h1>All completed work in one professional project library.</h1>
+        <p>Add real screenshots and live links here as each project finishes. Clients can review the kind of websites, UI, SEO pages, and animated experiences Aspire can build.</p>
+      </section>
+
+      <section class="toolbar reveal" aria-label="Project filters">
+        <button class="filter-btn active" type="button" data-filter="all">All</button>
+        <button class="filter-btn" type="button" data-filter="website">Websites</button>
+        <button class="filter-btn" type="button" data-filter="animation">Animation</button>
+        <button class="filter-btn" type="button" data-filter="ui">UI</button>
+      </section>
+
+      <section class="section reveal">
+        <div id="allProjects" class="project-grid wide"></div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <span>Aspire by Pruthvi</span>
+      <span>Send this page to clients when you want them to review your work.</span>
+    </footer>
+
+    <script src="script.js?v=3" defer></script>
+  </body>
+</html>
